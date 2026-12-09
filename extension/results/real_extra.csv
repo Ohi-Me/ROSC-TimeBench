@@ -1,0 +1,28 @@
+cohort,horizon,n,rosc,cycles,metric,estimate,ci_low,ci_high
+Zenodo,30,399,124,4714,N1 empirical time-only event AUROC,0.8724,0.8324,0.9074
+Zenodo,30,399,124,4714,N1 binormal benchmark from medians/IQRs,0.93,0.8312,0.95
+Zenodo,30,399,124,4714,N2 landmark-matched AUROC: elapsed time,0.5,0.5,0.5
+Zenodo,30,399,124,4714,N2 landmark-matched AUROC: baseline-only landmark model,0.6551,0.6016,0.706
+Zenodo,30,399,124,4714,N2 landmark-matched AUROC: baseline + time landmark model,0.6477,0.5936,0.6984
+Zenodo,30,399,124,4714,N2 landmark-matched AUROC: event-level model at every cycle,0.6338,0.583,0.6842
+Zenodo,30,399,124,4714,pooled cycle AUROC: baseline-only landmark model,0.6472,0.5971,0.6944
+Zenodo,30,399,124,4714,event AUROC: baseline + time model,0.9011,0.8637,0.9334
+Zenodo,30,399,124,4714,event AUROC: baseline-only model,0.6778,0.6151,0.7339
+CAAM,30,112,46,1070,N1 empirical time-only event AUROC,0.891,0.8217,0.9469
+CAAM,30,112,46,1070,N1 binormal benchmark from medians/IQRs,0.8853,0.7268,0.9675
+CAAM,30,112,46,1070,N2 landmark-matched AUROC: elapsed time,0.5,0.5,0.5
+CAAM,30,112,46,1070,N2 landmark-matched AUROC: baseline-only landmark model,0.5918,0.5039,0.6784
+CAAM,30,112,46,1070,N2 landmark-matched AUROC: baseline + time landmark model,0.5827,0.4944,0.6712
+CAAM,30,112,46,1070,N2 landmark-matched AUROC: event-level model at every cycle,0.5724,0.4745,0.6656
+CAAM,30,112,46,1070,pooled cycle AUROC: baseline-only landmark model,0.5697,0.4868,0.656
+CAAM,30,112,46,1070,event AUROC: baseline + time model,0.8732,0.8004,0.934
+CAAM,30,112,46,1070,event AUROC: baseline-only model,0.5743,0.4649,0.6836
+IHCA,30,350,214,2003,N1 empirical time-only event AUROC,0.8266,0.7777,0.8759
+IHCA,30,350,214,2003,N1 binormal benchmark from medians/IQRs,0.8685,0.8165,0.9411
+IHCA,30,350,214,2003,N2 landmark-matched AUROC: elapsed time,0.5,0.5,0.5
+IHCA,30,350,214,2003,N2 landmark-matched AUROC: baseline-only landmark model,0.5274,0.4867,0.5709
+IHCA,30,350,214,2003,N2 landmark-matched AUROC: baseline + time landmark model,0.5187,0.4776,0.5623
+IHCA,30,350,214,2003,N2 landmark-matched AUROC: event-level model at every cycle,0.5196,0.475,0.5614
+IHCA,30,350,214,2003,pooled cycle AUROC: baseline-only landmark model,0.5484,0.5025,0.5947
+IHCA,30,350,214,2003,event AUROC: baseline + time model,0.817,0.7655,0.8672
+IHCA,30,350,214,2003,event AUROC: baseline-only model,0.5575,0.4963,0.6188

@@ -1,0 +1,7 @@
+pmid,study,rosc_q,no_rosc_q,time_only_benchmark,reported_auroc,share_of_reported_above_0_5,note
+43058494,AutoML Utstein model (total CPR duration),"(10.25, 19.5, 27)","(30, 40, 58)",0.82,0.98,0.67,model includes cumulative adrenaline and intervention times
+42947809,intra-arrest blood-marker model (chest compression duration),"(8, 13, 30)","(34, 46, 63)",0.852,0.807,1.15,duration and adrenaline deliberately excluded from model
+40941689,ED real-time predictors (total CPR duration),"(17, 30, 40)","(30, 40, 50)",0.674,,,AUROC of final model not extracted
+37278780,"EtCO2 + RACA score (ED CPR duration, derivation cohort)","(9, 14, 28)","(27, 31, 34)",0.779,0.82,0.87,minimum EtCO2 over the whole ED resuscitation
+40596889,"ROSC scores in ambulance arrests (CPR duration, s)","(295, 372, 705)","(220, 526, 900)",0.562,0.791,0.21,baseline scores; durations similar between groups
+37900904,prehospital ROSC nomogram (CPR duration; median and IQR width only),"(2, 10, 18)","(29, 38, 47)",0.934,0.963,0.94,quartiles approximated from median and IQR width

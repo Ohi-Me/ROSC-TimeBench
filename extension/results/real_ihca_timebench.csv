@@ -1,0 +1,47 @@
+cohort,horizon,n,excluded,rosc,cycles,metric,estimate,ci_low,ci_high,repeated_cv_sd
+IHCA,30.0,350,18,214,2003,"event: elapsed time alone, fixed direction (shorter = ROSC)",0.8266,0.7777,0.8759,0.0
+IHCA,30.0,350,18,214,2003,event: elapsed-time model (CV),0.8159,0.7636,0.8672,0.0024
+IHCA,30.0,350,18,214,2003,event: baseline-only model (CV),0.5575,0.4963,0.6188,0.0116
+IHCA,30.0,350,18,214,2003,event: baseline + time model (CV),0.817,0.7655,0.8672,0.0046
+IHCA,30.0,350,18,214,2003,"cycle: elapsed time alone, fixed direction (shorter = ROSC)",0.599,0.5599,0.6388,0.0
+IHCA,30.0,350,18,214,2003,cycle: elapsed-time landmark model (CV),0.5883,0.5498,0.6272,0.0084
+IHCA,30.0,350,18,214,2003,cycle: baseline + time landmark model (CV),0.6102,0.5674,0.6526,0.0056
+IHCA,30.0,350,18,214,2003,cycle: event-level model applied at every cycle,0.6055,0.5632,0.6464,0.0046
+IHCA,30.0,350,18,214,2003,cycle: observed ROSC rate per cycle,0.1068,0.0919,0.1232,0.0
+IHCA,30.0,350,18,214,2003,"cycle: landmark model, mean predicted probability",0.1084,0.1041,0.1127,0.0003
+IHCA,30.0,350,18,214,2003,"cycle: landmark model, calibration slope",0.8304,0.5226,1.1679,0.0373
+IHCA,30.0,350,18,214,2003,"cycle: landmark model, Brier score",0.0943,0.0825,0.1071,0.0002
+IHCA,30.0,350,18,214,2003,"cycle: event-level model at every cycle, mean predicted probability",0.6569,0.6366,0.6784,0.0011
+IHCA,30.0,350,18,214,2003,"cycle: event-level model at every cycle, Brier score",0.4404,0.4234,0.4573,0.0013
+IHCA,30.0,350,18,214,2003,event: observed ROSC rate at the last cycle,0.6114,0.5571,0.6601,0.0
+IHCA,30.0,350,18,214,2003,"event: baseline + time model, mean predicted probability",0.6116,0.5806,0.6415,0.0007
+IHCA,30.0,350,18,214,2003,difference: event baseline+time minus event time alone,0.0012,-0.0195,0.0212,0.0037
+IHCA,30.0,350,18,214,2003,difference: cycle landmark baseline+time minus cycle time-only landmark,0.0218,-0.0093,0.0525,0.0074
+IHCA,30.0,350,18,214,2003,difference: event time-only AUROC minus cycle time-only landmark AUROC,0.2275,0.1843,0.2721,0.0078
+IHCA,30.0,350,18,214,2003,"audit: ROSC rate per cycle, landmark 0-8 min (cycles 1106)",0.1374,,,
+IHCA,30.0,350,18,214,2003,"audit: ROSC rate per cycle, landmark 8-16 min (cycles 531)",0.0829,,,
+IHCA,30.0,350,18,214,2003,"audit: ROSC rate per cycle, landmark 16-24 min (cycles 271)",0.0664,,,
+IHCA,30.0,350,18,214,2003,"audit: ROSC rate per cycle, landmark 24-30 min (cycles 95)",0.0,,,
+"IHCA, no cap",1000000000.0,350,18,216,2092,"event: elapsed time alone, fixed direction (shorter = ROSC)",0.8164,0.7671,0.8665,0.0
+"IHCA, no cap",1000000000.0,350,18,216,2092,event: elapsed-time model (CV),0.8061,0.7541,0.858,0.0014
+"IHCA, no cap",1000000000.0,350,18,216,2092,event: baseline-only model (CV),0.5513,0.4897,0.6125,0.0118
+"IHCA, no cap",1000000000.0,350,18,216,2092,event: baseline + time model (CV),0.8075,0.757,0.8586,0.0031
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: elapsed time alone, fixed direction (shorter = ROSC)",0.6119,0.5718,0.6509,0.0
+"IHCA, no cap",1000000000.0,350,18,216,2092,cycle: elapsed-time landmark model (CV),0.6003,0.562,0.6392,0.0026
+"IHCA, no cap",1000000000.0,350,18,216,2092,cycle: baseline + time landmark model (CV),0.6191,0.5754,0.66,0.0044
+"IHCA, no cap",1000000000.0,350,18,216,2092,cycle: event-level model applied at every cycle,0.615,0.5736,0.6547,0.0032
+"IHCA, no cap",1000000000.0,350,18,216,2092,cycle: observed ROSC rate per cycle,0.1033,0.0886,0.1198,0.0
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: landmark model, mean predicted probability",0.1045,0.0996,0.1096,0.0003
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: landmark model, calibration slope",0.668,0.3038,1.1119,0.0761
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: landmark model, Brier score",0.0915,0.0798,0.1046,0.0001
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: event-level model at every cycle, mean predicted probability",0.629,0.6025,0.6562,0.001
+"IHCA, no cap",1000000000.0,350,18,216,2092,"cycle: event-level model at every cycle, Brier score",0.4091,0.3884,0.4301,0.0011
+"IHCA, no cap",1000000000.0,350,18,216,2092,event: observed ROSC rate at the last cycle,0.6171,0.5656,0.6686,0.0
+"IHCA, no cap",1000000000.0,350,18,216,2092,"event: baseline + time model, mean predicted probability",0.6163,0.5899,0.6421,0.001
+"IHCA, no cap",1000000000.0,350,18,216,2092,difference: event baseline+time minus event time alone,0.0014,-0.0145,0.0168,0.0027
+"IHCA, no cap",1000000000.0,350,18,216,2092,difference: cycle landmark baseline+time minus cycle time-only landmark,0.0188,-0.0034,0.0402,0.0042
+"IHCA, no cap",1000000000.0,350,18,216,2092,difference: event time-only AUROC minus cycle time-only landmark AUROC,0.2058,0.1619,0.2536,0.0029
+"IHCA, no cap",1000000000.0,350,18,216,2092,"audit: ROSC rate per cycle, landmark 0-8 min (cycles 1106)",0.1374,,,
+"IHCA, no cap",1000000000.0,350,18,216,2092,"audit: ROSC rate per cycle, landmark 8-16 min (cycles 531)",0.0829,,,
+"IHCA, no cap",1000000000.0,350,18,216,2092,"audit: ROSC rate per cycle, landmark 16-24 min (cycles 271)",0.0664,,,
+"IHCA, no cap",1000000000.0,350,18,216,2092,"audit: ROSC rate per cycle, landmark 24-99 min (cycles 184)",0.0109,,,

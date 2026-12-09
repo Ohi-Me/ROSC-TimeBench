@@ -55,6 +55,8 @@ def download(data):
             f = [f for f in meta["files"] if f["filename"].lower().endswith(".dta")][0]
             p = os.path.join(data, "mbwykx585m_" + f["filename"].replace(" ", "_"))
             open(p, "wb").write(get(f["content_details"]["download_url"], headers=H).content)
+            if os.path.getsize(p) == 0:
+                os.remove(p); raise ValueError("empty download")
             c = [p]
         except (requests.RequestException, ValueError, KeyError, IndexError):
             sys.exit("Could not reach Mendeley Data. Download the .dta file from https://data.mendeley.com/datasets/mbwykx585m/1 "

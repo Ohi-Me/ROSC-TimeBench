@@ -2,7 +2,7 @@
 
 How much does elapsed resuscitation time alone contribute to event-level versus cycle-level prediction of return of spontaneous circulation (ROSC)?
 
-Analysis code for the Correspondence on Huang et al., *Resuscitation* 2026;229:111387.
+Analysis code for the Correspondence on Huang et al., *Resuscitation* 2026;229:111387 (repository root), and for the follow-up Original paper on elapsed-time leakage in intra-arrest ROSC prediction ([extension/](extension/README.md)): a simulation of four leakage routes, a time-only benchmark computable from published duration quartiles, a landmark-matched AUROC, a third open dataset and a methodological review of 42 studies.
 
 Rohit Kumar, Urvashi Bansal. Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology Jalandhar, India.
 
@@ -44,4 +44,4 @@ If Mendeley Data cannot be reached, download the `.dta` file from https://data.m
 - Huang et al.'s figures are an external reference, not a head-to-head comparison.
 
 ## Licence
-Code: MIT. The datasets keep their CC BY 4.0 licences; cite them as above.
+Code: MIT. The datasets keep their CC BY 4.0 licences; cite them as above (the extension also uses Kailasam K, *IHCA data* [dataset], Zenodo 2026, doi:10.5281/zenodo.20578205).

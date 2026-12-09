@@ -1,0 +1,51 @@
+pmid,year,journal,setting,outcome,predictor_or_model,prediction_time,duration_feature,duration_proxy,whole_episode_summary,evaluation_unit,reported_auroc,time_only_baseline,leak_risk,include,notes
+43058494,2026,BMC Emerg Med,OHCA ED,ROSC,AutoML (Utstein),end of resuscitation,yes (times CA->intubation and CA->IV),yes (cumulative epinephrine dose),no,event,0.98,no,high,yes,cumulative adrenaline dose and intervention times
+43020455,2026,Resuscitation,OHCA ED,ROSC in next 2-min cycle,LSTM on EtCO2 sequence,each cycle (time-updated),implicit (sequence length),no,no,event (primary) and cycle,0.876 event / 0.685 cycle,no,moderate,yes,index paper of the Correspondence; reported both levels
+42949906,2026,PLoS One,IHCA,sustained ROSC,perfusion index + EtCO2,end of resuscitation,no,no,yes (event-average PI and EtCO2),event,0.808,no,high,yes,post-ROSC values excluded but average spans whole episode
+42947809,2026,Front Med,OHCA ED,sustained ROSC,blood markers during CPR (logistic),blood draw time (unclear),no (in univariable only),no (epinephrine in univariable only),no,event,0.832 (0.807 optimism-corrected),no,moderate,yes,check timing of blood draw relative to duration
+42331690,2026,Clin Ther,ED CA,ROSC,PETCO2 at fixed times + initial/terminal/average,mixed incl. terminal value,yes (CPR duration <=30 min associated),yes (epinephrine and bicarbonate doses),yes (terminal and average PETCO2),event,not in abstract,no,high,yes,
+42331277,2026,Resuscitation,ICU IHCA,ROSC,DBP and EtCO2 means; last pre-outcome values,whole episode (primary); last value (secondary),no,no,yes (episode mean),event,0.78 / 0.69 (mean); 0.96 / 0.85 (last),no,moderate,yes,authors flag last values as peri-outcome (good practice example)
+41858403,2026,World J Emerg Med,OHCA EMS,prehospital ROSC,logistic,end of on-scene resuscitation,yes (on-scene CPR duration; scene time),no,no,event,0.697,no,high,yes,
+41794117,2026,Resuscitation,OHCA EMS,ROSC within 2 min,1-D CNN on 5-s ECG segments,each segment,no,no,no,segment,0.921,no,unclear,yes,check how segments were sampled relative to ROSC
+41455882,2025,BMC Emerg Med,OHCA ED,ROSC,logistic,end of resuscitation,yes (CPR duration >=30 min),yes (total epinephrine; number of defibrillations),no,event,0.833,no,high,yes,authors state not for real-time use
+40941689,2025,Diagnostics,ED CA,ROSC,logistic + labs,end of resuscitation,yes (CPR duration),no,no,event,not in abstract,no,high,yes,
+40596889,2025,BMC Emerg Med,CA during ambulance transport,ROSC,P-ROSC / RACA / UB-ROSC / CASPRI scores,baseline,no,no,no,event,0.66-0.79,no,low,yes,baseline scores only
+40311838,2025,Resuscitation,paediatric OHCA,ROSC and 30-day survival,peak EtCO2 during CPR,whole episode,no,no,yes (maximum EtCO2),event,0.80-0.81,no,high,yes,
+39745399,2025,Pol Arch Intern Med,IHCA,ROSC,rSO2 vs EtCO2 during CPR,whole episode,no,no,yes (mean over resuscitation),event,0.978 / 0.815,no,high,yes,
+38497047,2024,Resusc Plus,IHCA PEA,PEA evolution to ROSC,ECG + impedance features,PEA segment,no,no,no,segment,0.803,no,unclear,yes,check segment timing
+38046585,2023,Front Neurol,IHCA,non-ROSC,nomogram,end of resuscitation,yes (CPR duration >23 min),yes (total adrenaline >3 mg),no,event,0.904,no,high,yes,
+37990066,2023,Sci Rep,OHCA EMS (PAROS),ROSC on scene,LightGBM time-adaptive cohort,each minute,landmark time,no,no,landmark,0.85-0.87,no,low,yes,check evaluation pooling across minutes
+37900904,2023,World J Cardiol,OHCA EMS,prehospital ROSC,nomogram,end of resuscitation,yes (CPR duration),no,no,event,0.963,no,high,yes,
+37354894,2023,Am J Emerg Med,OHCA ED,ROSC,POC-ED-ROSC (blood gas at ED arrival),ED arrival,prehospital duration (known at ED arrival),no,no,event,0.75,no,low,yes,prehospital duration is legitimately known at ED arrival
+37278780,2023,West J Emerg Med,OHCA ED,ROSC,EtCO2 + RACA,whole episode,no,no,yes (minimum EtCO2 during CPR),event,0.82,no,high,yes,minimum over a longer episode is mechanically lower
+37215240,2023,Arch Acad Emerg Med,OHCA EMS,sustained ROSC,PRAD-CCPR score,end of resuscitation,yes (CPR duration <30 min),no,no,event,0.759,no,high,yes,
+37115946,2023,Eur J Emerg Med,IHCA,failure to achieve ROSC,random forest,emergency team arrival,no,no,no,event,0.90,no,low,yes,good practice: data available at team arrival only
+36544293,2023,Am J Emerg Med,OHCA EMS,prehospital ROSC,deep neural network,end of scene time,yes (scene time interval),no,no,event,0.828,no,high,yes,
+36260382,2021,J Med Internet Res,OHCA ED (Korea),neurological outcome and survival,TACOM time-adaptive,each minute,landmark time,no,no,landmark,0.73-0.91,no,low,yes,outcome is survival/neurological; landmark design
+35750286,2022,Resuscitation,OHCA ED,ROSC,EtCO2 trajectory groups (GBTM),whole episode,no,no,yes (trajectory over whole CPR),event,0.69,no,high,yes,
+35706500,2022,EClinicalMedicine,OHCA EMS (PAROS),prehospital ROSC,P-ROSC score (AutoScore),end of prehospital phase,no,yes (prehospital drug administration),no,event,0.806,no,moderate,yes,check whether drug administration depends on duration
+34879495,2021,Am J Emerg Med,OHCA shocked,death on or before ED arrival,TOR rule (EMS call-to-ED time + EtCO2),ED arrival,yes (call-to-ED time >20 min),no,no,event,not in abstract,no,moderate,yes,
+34548227,2021,J Emerg Med,OHCA ED,survived event (sustained ROSC),RF / MLP / LR,unclear,unclear,unclear,no,event,0.712,no,unclear,yes,check 11 predictors
+34417073,2022,Ann Emerg Med,OHCA EMS,time to on-scene ROSC,Cox / RSF / DeepHit,baseline (time-to-event),no,no,no,time-to-event,C-index 0.873,n/a,low,yes,survival framework avoids the problem
+34416306,2021,Resuscitation,OHCA PEA,ROSC,delta EtCO2 first-to-final; final EtCO2,whole episode,no,no,yes (final value and delta),event,not in abstract,no,high,yes,
+32570657,2020,Stud Health Technol Inform,OHCA,ROSC,machine learning vs RACA,unclear,unclear,unclear,unclear,event,not in abstract,no,unclear,yes,
+32187434,2020,Int J Clin Pract,OHCA ED,sustained ROSC,WATCH-CPR score,end of resuscitation,yes (chest compression duration <30 min),no,no,event,0.775,no,high,yes,
+31742569,2019,Eur J Anaesthesiol,OHCA non-shockable,sustained ROSC,initial EtCO2,fixed early time,no,no,no,event,not in abstract,n/a,low,yes,
+31613696,2020,Prehosp Emerg Care,OHCA EMS (France),ROSC,maximum EtCO2 during CPR,whole episode,no,no,yes (maximum EtCO2),event,0.77-0.89,no,high,yes,
+30978377,2019,Resuscitation,ED CA,ROSC,EtCO2 and cerebral oximetry (final minute; last-5-min trend; first-to-last delta),end of resuscitation,no,no,yes (final minute; delta),event,final minute 0.89 (CerOx),no,high,yes,
+29146493,2018,Resuscitation,OHCA EMS,ROSC,% of CO2 time points with positive trend,whole episode,no,no,yes (share over whole series),event,0.635,no,moderate,yes,
+28847626,2018,Am J Emerg Med,OHCA ED,sustained ROSC,rSO2 and EtCO2,unclear,no,no,unclear,event,0.69 / 0.77,no,unclear,yes,check measurement definition
+27658653,2017,Resuscitation,OHCA ED,ROSC (dynamic),parametric survival model,time-updated,landmark time,no,no,time-to-event,n/a,n/a,low,yes,good practice: survival framework
+26948821,2016,Resuscitation,OHCA ED,ROSC,3-min EtCO2,fixed early time,no,no,no,event,0.80,n/a,low,yes,
+43110011,2026,Curr Probl Cardiol,OHCA ED,ROSC,EtCO2 at 2 min vs arrival blood gas,fixed early time,no,no,no,event,0.83,n/a,low,yes,
+42901369,2026,Resuscitation,ED CA,ROSC,capnography during first six cycles,fixed early window,no,no,no,event,n/a (association),n/a,low,yes,
+34624410,2021,Resuscitation,OHCA and IHCA,ROSC,pulse oximetry waveform first 2 min,fixed early time,no,no,no,event,not in abstract,n/a,low,yes,
+21569166,2011,Acad Emerg Med,hospital CA,ROSC,capnography features 5-10 min after intubation,fixed window,no,no,no,event,n/a,n/a,low,yes,
+42145111,2026,Circulation,OHCA (PART trial),ROSC,EtCO2 trajectories,time-updated (earliest minute),no,no,trajectory,landmark-like,n/a (risk ratios),n/a,low,no,association study; no discrimination reported
+38452995,2024,Resuscitation,OHCA (Japan),favourable neurological outcome,AI-TOR rule,end of prehospital phase,no,no,no,event,0.95-0.97,n/a,n/a,no,outcome not ROSC
+38188554,2024,World J Emerg Med,CA,unsustained ROSC,post-ROSC delta EtCO2 and POP,after ROSC,no,no,no,episode,0.75-0.90,n/a,n/a,no,outcome after ROSC
+37751228,2024,Prehosp Emerg Care,OHCA EMS,mortality,max/min EtCO2,whole prehospital interval,no,no,yes,event,n/a,n/a,n/a,no,outcome mortality
+27923115,2017,Resuscitation,OHCA EMS,survival,universal TOR rule,end of prehospital phase,no,no,no,event,n/a,n/a,n/a,no,outcome survival
+43139155,2026,Resuscitation,IHCA,survival,hospital-level duration,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,no,association study
+34863527,2022,Ann Emerg Med,OHCA,ROSC,commentary,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,no,commentary
+24361671,2014,Resuscitation,OHCA EMS,ROSC,initial EtCO2 cut-off,fixed early time,no,no,no,event,n/a,n/a,low,no,no discrimination reported
