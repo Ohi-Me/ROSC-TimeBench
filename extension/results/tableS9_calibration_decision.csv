@@ -1,0 +1,37 @@
+cohort,part,group,n,observed,landmark_model,event_model_every_cycle,flagged,rosc_among_flagged,auroc
+ED (Zenodo),calibration,0-10 min,1949,0.016,0.019,0.827,,,
+ED (Zenodo),calibration,10-20 min,1637,0.04,0.032,0.633,,,
+ED (Zenodo),calibration,20-30 min,1128,0.024,0.032,0.211,,,
+ED (Zenodo),calibration,slope (all cycles),4714,,0.932,0.07,,,
+ED (Zenodo),decision,"L=10 min | event model, completed duration (naive) | stop if < 5%",363,0.256,0.751,,0.0,0.0,0.671
+ED (Zenodo),decision,"L=10 min | event model, completed duration (naive) | stop if < 10%",363,0.256,0.751,,0.0,0.0,0.671
+ED (Zenodo),decision,L=10 min | landmark hazard model | stop if < 5%,363,0.256,0.272,,0.0,0.0,0.666
+ED (Zenodo),decision,L=10 min | landmark hazard model | stop if < 10%,363,0.256,0.272,,0.0,0.0,0.666
+ED (Zenodo),decision,"L=20 min | event model, completed duration (naive) | stop if < 5%",254,0.106,0.367,,0.0,0.0,0.609
+ED (Zenodo),decision,"L=20 min | event model, completed duration (naive) | stop if < 10%",254,0.106,0.367,,10.0,0.0,0.609
+ED (Zenodo),decision,L=20 min | landmark hazard model | stop if < 5%,254,0.106,0.146,,0.0,0.0,0.568
+ED (Zenodo),decision,L=20 min | landmark hazard model | stop if < 10%,254,0.106,0.146,,144.0,10.0,0.568
+CAAM,calibration,0-10 min,521,0.044,0.045,0.844,,,
+CAAM,calibration,10-20 min,377,0.048,0.048,0.583,,,
+CAAM,calibration,20-30 min,172,0.029,0.041,0.151,,,
+CAAM,calibration,slope (all cycles),1070,,0.472,0.086,,,
+CAAM,decision,"L=10 min | event model, completed duration (naive) | stop if < 5%",87,0.264,0.733,,0.0,0.0,0.52
+CAAM,decision,"L=10 min | event model, completed duration (naive) | stop if < 10%",87,0.264,0.733,,0.0,0.0,0.52
+CAAM,decision,L=10 min | landmark hazard model | stop if < 5%,87,0.264,0.329,,0.0,0.0,0.478
+CAAM,decision,L=10 min | landmark hazard model | stop if < 10%,87,0.264,0.329,,1.0,0.0,0.478
+CAAM,decision,"L=20 min | event model, completed duration (naive) | stop if < 5%",52,0.096,0.267,,0.0,0.0,0.43
+CAAM,decision,"L=20 min | event model, completed duration (naive) | stop if < 10%",52,0.096,0.267,,0.0,0.0,0.43
+CAAM,decision,L=20 min | landmark hazard model | stop if < 5%,52,0.096,0.172,,0.0,0.0,0.413
+CAAM,decision,L=20 min | landmark hazard model | stop if < 10%,52,0.096,0.172,,11.0,1.0,0.413
+ICU,calibration,0-10 min,1279,0.136,0.133,0.809,,,
+ICU,calibration,10-20 min,524,0.067,0.081,0.498,,,
+ICU,calibration,20-30 min,200,0.025,0.024,0.103,,,
+ICU,calibration,slope (all cycles),2003,,0.83,0.402,,,
+ICU,decision,"L=10 min | event model, completed duration (naive) | stop if < 5%",140,0.286,0.656,,0.0,0.0,0.551
+ICU,decision,"L=10 min | event model, completed duration (naive) | stop if < 10%",140,0.286,0.656,,0.0,0.0,0.551
+ICU,decision,L=10 min | landmark hazard model | stop if < 5%,140,0.286,0.398,,0.0,0.0,0.536
+ICU,decision,L=10 min | landmark hazard model | stop if < 10%,140,0.286,0.398,,0.0,0.0,0.536
+ICU,decision,"L=20 min | event model, completed duration (naive) | stop if < 5%",55,0.091,0.186,,0.0,0.0,0.396
+ICU,decision,"L=20 min | event model, completed duration (naive) | stop if < 10%",55,0.091,0.186,,0.0,0.0,0.396
+ICU,decision,L=20 min | landmark hazard model | stop if < 5%,55,0.091,0.101,,0.0,0.0,0.336
+ICU,decision,L=20 min | landmark hazard model | stop if < 10%,55,0.091,0.101,,32.0,4.0,0.336

@@ -1,0 +1,7 @@
+group,n,observed,landmark_model,ci_low,ci_high
+last value in the whole record,26,12.0,0.521,0.291,0.759
+maximum over the whole record,26,12.0,0.512,0.272,0.741
+mean over the whole record,26,12.0,0.577,0.331,0.806
+last value before the outcome minute,24,10.0,0.482,0.244,0.736
+first value,26,12.0,0.562,0.315,0.793
+value available at the landmark (matched),145,9.0,0.629,0.388,0.87

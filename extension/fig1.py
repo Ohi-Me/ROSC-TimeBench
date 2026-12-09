@@ -16,11 +16,12 @@ for s in ["top", "right", "left"]: a.spines[s].set_visible(False)
 a.set_title("Event level: one prediction per resuscitation, after it ended (star/cross).  Landmark level: one prediction per patient per cycle, using only data so far.", fontsize=8.5)
 R = [("R1 Completed duration", "Elapsed time at the end of the\nresuscitation, or the time of evaluation"),
      ("R2 Duration proxies", "Cumulative adrenaline, number of\nshocks or interventions"),
-     ("R3 End or whole-episode summaries", "Final, maximum, mean or trend of a\nsignal; includes the rise at ROSC"),
-     ("R4 Monitor-driven termination", "Teams stop when readings are low, so\nthe last reading of non-ROSC is low")]
+     ("R3 End or whole-\nepisode summaries","Final, maximum, mean or trend of a\nsignal; includes the rise at ROSC"),
+     ("R4 Monitor-driven termination", "Teams stop when readings are low, so\nthe last reading of non-ROSC is low"),
+     ("R5 Implicit duration", "Sequence models learn the number\nof steps, even without a duration input")]
 for k, (h, t) in enumerate(R):
-    b = f.add_axes([0.03 + k * 0.245, 0.04, 0.225, 0.3]); b.axis("off")
+    b = f.add_axes([0.01 + k * 0.198, 0.04, 0.188, 0.3]); b.axis("off")
     b.add_patch(plt.Rectangle((0, 0), 1, 1, fc="#fbeee6", ec="#c0504d", transform=b.transAxes))
-    b.text(0.5, 0.75, h, ha="center", fontsize=7.5, weight="bold", transform=b.transAxes)
-    b.text(0.5, 0.32, t, ha="center", fontsize=8, transform=b.transAxes)
+    b.text(0.5, 0.75, h, ha="center", fontsize=7.2, weight="bold", transform=b.transAxes)
+    b.text(0.5, 0.32, t, ha="center", fontsize=6.8, transform=b.transAxes)
 plt.savefig("results/fig1_design.png", dpi=300); plt.savefig("results/fig1_design.pdf"); print("fig1 done")

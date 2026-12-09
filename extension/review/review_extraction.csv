@@ -49,3 +49,27 @@ pmid,year,journal,setting,outcome,predictor_or_model,prediction_time,duration_fe
 43139155,2026,Resuscitation,IHCA,survival,hospital-level duration,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,no,association study
 34863527,2022,Ann Emerg Med,OHCA,ROSC,commentary,n/a,n/a,n/a,n/a,n/a,n/a,n/a,n/a,no,commentary
 24361671,2014,Resuscitation,OHCA EMS,ROSC,initial EtCO2 cut-off,fixed early time,no,no,no,event,n/a,n/a,low,no,no discrimination reported
+40707962,2025,Scand J Trauma Resusc Emerg Med,IHCA+OHCA ED,non-ROSC (termination),serial POCUS: cardiac standstill duration,end of resuscitation,no,yes (cumulative standstill duration),no,event,not in abstract,no,high,yes,Europe PMC addition; abstract-level; standstill duration accumulates with resuscitation time
+41759814,2026,Resuscitation,IHCA,ROSC,EEG pattern and rSO2 during CPR,any time during CPR,no,no,yes (pattern at any time during CPR),event,n/a (association),no,moderate,yes,Europe PMC addition; abstract-level
+40248253,2025,Front Cardiovasc Med,IHCA,ROSC,logistic + PIIV,end of resuscitation,yes (CPR duration),yes (adrenaline dosage),no,event,not in abstract,no,high,yes,Europe PMC addition; abstract-level
+37821950,2023,Eur J Med Res,OHCA prehospital,ROSC,skeletal muscle and brain rSO2 (basal; maximal; delta),end of resuscitation,no,no,yes (maximum and max-min over CPR),event,not in abstract,no,high,yes,Europe PMC addition; abstract-level; pilot n=20
+38387215,2024,Am J Emerg Med,OHCA prehospital,ROSC,serial capillary lactate during CPR,serial,no,no,unclear (course over CPR),event,not in abstract,no,moderate,yes,Europe PMC addition; abstract-level
+40055156,2025,J Coll Physicians Surg Pak,IHCA ED,non-ROSC,lactate clearance at 10 and 20 min,fixed times (10; 20 min),no,no,no,event,0.991 / 0.997,no,moderate,yes,Europe PMC addition; abstract-level; fixed time points require CPR to continue to 20 min (conditioning on duration)
+39224381,2024,Heliyon,CA (mixed) hospital,ROSC,nomogram (LASSO + logistic),end of resuscitation,yes (CPR compression duration),yes (epinephrine; NaHCO3; defibrillation),no,event,C-index 0.933,no,high,yes,Europe PMC addition; abstract-level
+35227214,2022,BMC Emerg Med,ED,ROSC,pulse-wave cerebral SnO2 (initial; mean; maximum),end of resuscitation,no,no,yes (mean and maximum during CPR),event,not in abstract,no,high,yes,Europe PMC addition; abstract-level
+35358664,2022,Resuscitation,OHCA prehospital,ROSC,temporal change in peripheral and cerebral rSO2,end of resuscitation,no,no,yes (change over CPR until ROSC or TOR),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
+37583382,2023,J Emerg Trauma Shock,ED,ROSC,point-of-care tests within 10 min of CPR,fixed early (10 min),no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
+33045006,2020,PLoS One,OHCA ED,ROSC,ionized calcium at ED arrival,ED arrival,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
+30446504,2019,Emerg Med J,OHCA ED,ROSC,initial cerebral tissue oxygenation index,ED arrival,no,no,no,event,0.88,no,low,yes,Europe PMC addition; abstract-level
+31004721,2019,Resuscitation,OHCA ED,ROSC,rSO2 baseline and maximum rise over t minutes,fixed windows (4-20 min),no,no,yes (maximum rise within window),event,0.91,no,moderate,yes,Europe PMC addition; abstract-level; window may include values at ROSC
+28380019,2017,PLoS One,OHCA ED,ROSC,ROTEM and lactate during CPR,ED arrival,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
+27336894,2016,Medicine (Baltimore),OHCA ED,ROSC,arterial blood gas on ED arrival,ED arrival,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
+24662518,2015,Emerg Med J,ED,ROSC,mean rSO2 during CPR,end of resuscitation,no,no,yes (mean over CPR),event,not in abstract,no,high,yes,Europe PMC addition; abstract-level
+32566238,2020,Acute Med Surg,OHCA prehospital,prehospital ROSC,rSO2 at ambulance and hospital arrival,fixed times,no,no,unclear (hospital-arrival value may follow ROSC),event,not in abstract,no,moderate,yes,Europe PMC addition; abstract-level
+24139953,2014,Am J Emerg Med,OHCA ED,ROSC,rise in cerebral saturation from start to end of CPR,end of resuscitation,no,no,yes (start-to-end change),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
+25559313,2015,Am J Emerg Med,OHCA ED,ROSC,initial and final abdominal and cerebral saturation,end of resuscitation,no,no,yes (start-to-end change),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
+PMC4123184,2014,Scand J Trauma Resusc Emerg Med,OHCA prehospital,non-ROSC,initial EtCO2 < 1.33 kPa,first measurement,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; no abstract in Europe PMC record; check full text
+25891961,2015,Resuscitation,IHCA ICU,ROSC,echocardiography during CPR (rhythm category),first assessment,no,no,no,event,n/a (rates),no,low,yes,Europe PMC addition; abstract-level
+34967366,2021,Medicine (Baltimore),OHCA prehospital,ROSC,CPR quality: CCF average; number of compression interruptions,end of resuscitation,no,yes (number of interruptions),yes (CCF average over CPR),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
+23333452,2013,Resuscitation,OHCA prehospital,hospital admission,PaO2 during CPR and CPR duration,end of resuscitation,yes (CPR duration),no,no,event,n/a,no,high,no,Europe PMC; excluded: outcome hospital admission not ROSC
+33589662,2021,Sci Rep,swine,ROSC,diffuse optical neuromonitoring,,,,,,,,,no,Europe PMC; excluded: animal study

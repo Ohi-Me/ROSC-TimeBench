@@ -1,16 +1,20 @@
 # Extension: elapsed-time leakage in intra-arrest ROSC prediction
 
-Code and results for the Original paper "Elapsed-time leakage in intra-arrest prediction of return of spontaneous circulation: simulation, three open datasets and a methodological review" (Kumar R, Bansal U; under review). It extends the Correspondence analysis in the repository root.
+Code and results for the Original paper "Beyond elapsed time: identifying information leakage in intra-arrest prediction of return of spontaneous circulation" (Kumar R, Bansal U; under review). It extends the Correspondence analysis in the repository root.
 
 ## Contents
 | File | Purpose |
 |---|---|
-| `sim.py`, `simsum.py` | Simulation of four leakage routes under four termination policies; summary of the runs |
+| `sim.py`, `simsum.py` | Simulation of leakage routes R1–R4 under four termination policies; summary of the runs |
 | `real.py` | Three open datasets: time-only event AUROC, landmark-matched AUROC, binormal benchmark |
 | `real2.py` | Legitimate durations, duration proxies and the quartile time-only benchmark |
 | `data_ihca.py` | Downloads the ICU in-hospital cardiac arrest dataset |
 | `pub_bench.py` | Time-only benchmark for published studies that report duration quartiles by outcome |
-| `figures.py`, `fig1.py` | Figures 1–3 and Table 2 |
+| `sim3.py` | Sequence models without a duration input (route R5: gradient-boosted trees, LSTM) and one-at-a-time sensitivity analyses |
+| `real3.py` | Calibration by landmark window, per-landmark AUROC, decision impact at 10 and 20 min, CAAM EtCO2 |
+| `pub_ci.py` | Parametric-bootstrap 95% CIs for the published-study benchmarks |
+| `lit2.py` | Europe PMC search; lists records not already in the PubMed set |
+| `figures.py`, `fig1.py`, `tables_v21.py` | Figures 1–3, Table 2, Supplementary Fig. S1 and Supplementary Tables S6 and S8–S11 |
 | `review/` | PubMed search string and the extraction table of the methodological review |
 | `results/` | Reference outputs (`simulation_runs.csv` holds every simulation run) |
 
@@ -25,10 +29,16 @@ python simsum.py results/simulation_runs.csv
 python real.py ../data
 python real2.py ../data
 python pub_bench.py
+python pub_ci.py
+python sim3.py seq 10 results/sim3_seq.csv
+python sim3.py sens 20 results/sim3_sens.csv
+python real3.py ../data
+python lit2.py
 python figures.py
 python fig1.py
+python tables_v21.py
 ```
 The datasets download automatically into `../data` (see the root README; the third dataset is Kailasam K, *IHCA data* [dataset], Zenodo 2026, doi:10.5281/zenodo.20578205, CC BY 4.0). The full simulation takes a few hours on one CPU.
 
 ## Review
-`review/review_extraction.csv` lists the 50 shortlisted studies with setting, predictors, prediction time, leakage routes, evaluation unit, reported AUROC and leak risk; 42 are included (`include = yes`).
+`review/review_extraction.csv` lists the 74 studies assessed for eligibility (50 from PubMed, 24 added from Europe PMC) with setting, predictors, prediction time, leakage routes, evaluation unit, reported AUROC and leak risk; 64 are included (`include = yes`). Rows added from Europe PMC were coded from abstracts (see `notes`). Search strings: `review/pubmed_search.txt`, `review/europepmc_search.txt`.
