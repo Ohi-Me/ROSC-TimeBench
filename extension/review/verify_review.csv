@@ -1,0 +1,65 @@
+pmid,found_record,year_sheet,year_record,title,reported_auroc_sheet,auroc_values_in_abstract,auroc_values_not_in_abstract,abstract_has_auc
+43058494,True,2026,2026,Research on a prediction model for outcomes of cardiopulmonary resuscitation in community out-of-hospital cardiac arrest,0.98,0.98,,True
+43020455,True,2026,2026,Cycle-to-cycle prediction of return of spontaneous circulation using end-tidal carbon dioxide dynamics in out-of-hospita,0.876 event / 0.685 cycle,0.876;0.685,,True
+42949906,True,2026,2026,Peripheral perfusion index combined with end-tidal carbon dioxide in predicting sustained return of spontaneous circulat,0.808,0.808,,True
+42947809,True,2026,2026,The predictive model of intra-arrest blood markers for the sustained return of spontaneous circulation in patients with ,0.832 (0.807 optimism-corrected),0.832;0.807,,True
+42331690,True,2026,2026,"Predictive Value of End-tidal Carbon Dioxide for Return of Spontaneous Circulation, Survival, and Neurological Outcomes ",not in abstract,,,False
+42331277,True,2026,2026,Diastolic blood pressure and end-tidal carbon dioxide during adult ICU cardiopulmonary resuscitation: association with r,0.78 / 0.69 (mean); 0.96 / 0.85 (last),0.78;0.69;0.96;0.85,,True
+41858403,True,2026,2026,Association between on-scene cardiopulmonary resuscitation duration and outcomes in out-of-hospital cardiac arrest patie,0.697,0.697,,True
+41794117,True,2026,2026,Deep learning-based ROSC prediction and ECG phenotyping in out-of-hospital cardiac arrest.,0.921,0.921,,True
+41455882,True,2025,2025,Predicting return of spontaneous circulation in out-of-hospital cardiac arrest resuscitated in the emergency department:,0.833,0.833,,True
+40941689,True,2025,2025,Real-Time Predictors of Return of Spontaneous Circulation in an Emergency Setting: A Five-Year Retrospective Study.,not in abstract,,,False
+40596889,True,2025,2025,Comparison of return of spontaneous circulation prediction scores in patients with cardiac arrest during ambulance trans,0.66-0.79,0.79,0.66,True
+40311838,True,2025,2025,The peak end-tidal carbon dioxide concentration recorded during cardiopulmonary resuscitation as an indicator of surviva,0.80-0.81,0.80,0.81,True
+39745399,True,2025,2025,Assessment of regional cerebral oxygen saturation and end-tidal carbon dioxide in prediction of a return of spontaneous ,0.978 / 0.815,0.978;0.815,,True
+38497047,True,2024,2024,Machine learning model to predict evolution of pulseless electrical activity during in-hospital cardiac arrest.,0.803,,0.803,True
+38046585,True,2023,2023,A model for predicting return of spontaneous circulation and neurological outcomes in adults after in-hospital cardiac a,0.904,0.904,,True
+37990066,True,2023,2023,Machine learning pre-hospital real-time cardiac arrest outcome prediction (PReCAP) using time-adaptive cohort model base,0.85-0.87,0.85;0.87,,True
+37900904,True,2023,2023,Establishment of a prediction model for prehospital return of spontaneous circulation in out-of-hospital patients with c,0.963,0.963,,True
+37354894,True,2023,2023,Point-of-care testing for adult out-of-hospital cardiac arrest resuscitated at the ED to predict ROSC: Development and e,0.75,0.75,,True
+37278780,True,2023,2023,End-tidal Carbon Dioxide + Return of Spontaneous Circulation After Cardiac Arrest (RACA) Score to Predict Outcomes After,0.82,0.82,,True
+37215240,True,2023,2023,Sustained Return of Spontaneous Circulation Following Out-of-Hospital Cardiac Arrest; Developing a Predictive Model Base,0.759,0.759,,True
+37115946,True,2023,2023,The value of a machine learning algorithm to predict adverse short-term outcome during resuscitation of patients with in,0.90,0.90,,True
+36544293,True,2023,2023,Evaluation of optimal scene time interval for out-of-hospital cardiac arrest using a deep neural network.,0.828,0.828,,True
+36260382,True,2021,2021,Developing a Time-Adaptive Prediction Model for Out-of-Hospital Cardiac Arrest: Nationwide Cohort Study in Korea.,0.73-0.91,0.73;0.91,,True
+35750286,True,2022,2022,Association between trajectories of end-tidal carbon dioxide and return of spontaneous circulation among emergency depar,0.69,0.69,,True
+35706500,True,2022,2022,Development and validation of an interpretable prehospital return of spontaneous circulation (P-ROSC) score for patients,0.806,0.806,,True
+34879495,True,2021,2021,Clinical prediction rule of termination of resuscitation for out-of-hospital cardiac arrest patient with pre-hospital de,not in abstract,,,False
+34548227,True,2021,2021,Predicting Survived Events in Nontraumatic Out-of-Hospital Cardiac Arrest: A Comparison Study on Machine Learning and Re,0.712,0.712,,True
+34417073,True,2022,2022,Use of Time-to-Event Analysis to Develop On-Scene Return of Spontaneous Circulation Prediction for Out-of-Hospital Cardi,C-index 0.873,0.873,,True
+34416306,True,2021,2021,The association between end-tidal CO2 and return of spontaneous circulation after out-of-hospital cardiac arrest with pu,not in abstract,,,False
+32570657,True,2020,2020,Prediction of ROSC After Cardiac Arrest Using Machine Learning.,not in abstract,,,False
+32187434,True,2020,2020,Predictive model of return of spontaneous circulation among patients with out-of-hospital cardiac arrest in Thailand: Th,0.775,0.775,,True
+31742569,True,2019,2019,Initial end-tidal carbon dioxide as a predictive factor for return of spontaneous circulation in nonshockable out-of-hos,not in abstract,,,False
+31613696,True,2020,2020,Maximum Value of End-Tidal Carbon Dioxide Concentrations during Resuscitation as an Indicator of Return of Spontaneous C,0.77-0.89,0.77;0.89,,True
+30978377,True,2019,2019,End tidal CO2 and cerebral oximetry for the prediction of return of spontaneous circulation during cardiopulmonary resus,final minute 0.89 (CerOx),0.89,,True
+29146493,True,2018,2018,Predicting ROSC in out-of-hospital cardiac arrest using expiratory carbon dioxide concentration: Is trend-detection inst,0.635,,0.635,True
+28847626,True,2018,2018,Cerebral oximetry versus end tidal CO2 in predicting ROSC after cardiac arrest.,0.69 / 0.77,0.69;0.77,,True
+27658653,True,2017,2017,Dynamic prediction of patient outcomes during ongoing cardiopulmonary resuscitation.,,,,False
+26948821,True,2016,2016,Prognostication of out-of-hospital cardiac arrest patients by 3-min end-tidal capnometry level in emergency department.,0.80,0.80,,True
+43110011,True,2026,2026,Early capnography versus the arrival blood gas for predicting return of spontaneous circulation in patients with out of ,0.83,0.83,,True
+42901369,True,2026,2026,Association between capnographic changes during pulse checks of varying durations and clinical outcomes during cardiopul,n/a (association),,,False
+34624410,True,2021,2021,Pulse oximetry waveform: A non-invasive physiological predictor for the return of spontaneous circulation in cardiac arr,not in abstract,,,True
+21569166,True,2011,2011,Mathematical modeling for prediction of survival from resuscitation based on computerized continuous capnography: proof ,,,,False
+40707962,True,2025,2025,The role of serial point-of-care ultrasound during cardiac arrest to predict termination of resuscitation.,not in abstract,,,False
+41759814,True,2026,2026,Relationship between cortical electrical responsiveness and changes in regional cerebral oxygenation (rSO2) and return o,n/a (association),,,False
+40248253,True,2025,2025,Influencing factors and predictive indicators of return of spontaneous circulation in in-hospital cardiac arrest.,not in abstract,,,True
+37821950,True,2023,2023,Skeletal muscle oxygenation during cardiopulmonary resuscitation as a predictor of return of spontaneous circulation: a ,not in abstract,,,False
+38387215,True,2024,2024,Is the lactate value predictive of the return of spontaneous circulation during CPR in nontraumatic OHCA?,not in abstract,,,False
+40055156,True,2025,2025,Is Lactate Clearance Useful in Predicting Cardiopulmonary Resuscitation Outcome and 48-Hour Mortality?,0.991 / 0.997,0.991;0.997,,True
+39224381,True,2024,2024,Factors predicting the return of spontaneous circulation rate of cardiopulmonary resuscitation in China: Development and,C-index 0.933,0.933,,True
+35227214,True,2022,2022,Prediction of return of spontaneous circulation during cardiopulmonary resuscitation by pulse-wave cerebral tissue oxyge,not in abstract,,,True
+35358664,True,2022,2022,Temporal changes in peripheral regional oxygen saturation associated with return of spontaneous circulation after out-of,n/a (association),,,False
+37583382,True,2023,2023,Emergency Department Point-of-Care Tests during Cardiopulmonary Resuscitation to Predict Cardiac Arrest Outcomes.,not in abstract,,,False
+33045006,True,2020,2020,Ionized calcium level at emergency department arrival is associated with return of spontaneous circulation in out-of-hos,not in abstract,,,False
+30446504,True,2019,2019,Near-infrared spectroscopy monitoring during out-of-hospital cardiac arrest: can the initial cerebral tissue oxygenation,0.88,0.88,,True
+31004721,True,2019,2019,Usefulness of cerebral rSO2 monitoring during CPR to predict the probability of return of spontaneous circulation.,0.91,0.91,,True
+28380019,True,2017,2017,Thromboelastometric analysis of the risk factors for return of spontaneous circulation in adult patients with out-of-hos,not in abstract,,,False
+27336894,True,2016,2016,Role of blood gas analysis during cardiopulmonary resuscitation in out-of-hospital cardiac arrest patients.,not in abstract,,,False
+24662518,True,2015,2015,Cerebral oximetry levels during CPR are associated with return of spontaneous circulation following cardiac arrest: an o,not in abstract,,,True
+32566238,True,2020,2020,Cerebral oxygenation monitoring during resuscitation by emergency medical technicians: a prospective multicenter observa,not in abstract,,,False
+24139953,True,2014,2014,Near infrared spectrophotometry (cerebral oximetry) in predicting the return of spontaneous circulation in out-of-hospit,n/a (association),,,False
+25559313,True,2015,2015,Abdominal oxygen saturation for monitoring return of spontaneous circulation in out-of-hospital cardiac arrest using nea,n/a (association),,,False
+PMC4123184,True,2014,2014,Can an initial end-tidal CO2 <1.33 kPa predict lack of return of spontaneous circulation during pre-hospital cardiac arr,not in abstract,,,False
+25891961,True,2015,2015,Echocardiography for prognostication during the resuscitation of intensive care unit patients with non-shockable rhythm ,n/a (rates),,,False
+34967366,True,2021,2021,The factor influencing the rate of ROSC for nontraumatic OHCA in New Taipei city.,n/a (association),,,False

@@ -1,0 +1,56 @@
+cohort,item,value
+ED,raw rows in file,400
+ED,rows with a usable record (CAAM: trial ID present),400
+ED,excluded: duration missing or <= 0,1
+ED,analysed,399
+ED,ROSC (any time),144
+ED,ROSC within 30 min,124
+ED,ROSC after 30 min (counted as no ROSC at 30-min horizon),20
+ED,"no ROSC, resuscitation longer than 30 min",137
+ED,"duration Q1/median/Q3, ROSC (min)",11/17/25
+ED,"duration Q1/median/Q3, no ROSC (min)",25/31/37
+ED,missing: age,0 (0.0%)
+ED,missing: sex,0 (0.0%)
+ED,missing: location,0 (0.0%)
+ED,missing: bystander CPR,0 (0.0%)
+ED,missing: shockable rhythm,0 (0.0%)
+ED,missing: aetiology,0 (0.0%)
+ED,patient-cycles (30-min horizon),4714
+ED,"cycles per patient, median (IQR)",14 (9-15)
+CAAM,raw rows in file,177
+CAAM,rows with a usable record (CAAM: trial ID present),112
+CAAM,excluded: duration missing or <= 0,0
+CAAM,analysed,112
+CAAM,ROSC (any time),48
+CAAM,ROSC within 30 min,46
+CAAM,ROSC after 30 min (counted as no ROSC at 30-min horizon),2
+CAAM,"no ROSC, resuscitation longer than 30 min",16
+CAAM,"duration Q1/median/Q3, ROSC (min)",7/11/18
+CAAM,"duration Q1/median/Q3, no ROSC (min)",19.8/23.5/29.5
+CAAM,missing: age,0 (0.0%)
+CAAM,missing: sex,0 (0.0%)
+CAAM,missing: witnessed,0 (0.0%)
+CAAM,missing: bystander CPR,0 (0.0%)
+CAAM,missing: shockable rhythm,0 (0.0%)
+CAAM,patient-cycles (30-min horizon),1070
+CAAM,"cycles per patient, median (IQR)",10 (6-13)
+ICU,raw rows in file,368
+ICU,rows with a usable record (CAAM: trial ID present),368
+ICU,excluded: duration missing or <= 0,18
+ICU,analysed,350
+ICU,ROSC (any time),216
+ICU,ROSC within 30 min,214
+ICU,ROSC after 30 min (counted as no ROSC at 30-min horizon),2
+ICU,"no ROSC, resuscitation longer than 30 min",14
+ICU,"duration Q1/median/Q3, ROSC (min)",3/5/10
+ICU,"duration Q1/median/Q3, no ROSC (min)",10/18/25
+ICU,missing: age,0 (0.0%)
+ICU,missing: sex,1 (0.3%)
+ICU,missing: shockable rhythm,0 (0.0%)
+ICU,missing: APS,1 (0.3%)
+ICU,patient-cycles (30-min horizon),2003
+ICU,"cycles per patient, median (IQR)",4 (2-9)
+ED,missing: EMS CPR duration,68
+ED,missing: number of defibrillations,0
+ICU,non-numeric TIME IN MIN values,"[nan, '60 (approximately)']"
+ICU,reasons resuscitation ended,"{'Survived - ROC': 221, 'Died - Efforts terminated, no sustained ROC': 147}"

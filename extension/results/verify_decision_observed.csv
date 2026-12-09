@@ -1,0 +1,7 @@
+cohort,landmark,n_still_in_cpr,observed_rosc_by_30
+ED,10,363,0.256
+ED,20,254,0.106
+CAAM,10,87,0.264
+CAAM,20,52,0.096
+ICU,10,140,0.286
+ICU,20,55,0.091

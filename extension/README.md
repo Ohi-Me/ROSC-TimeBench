@@ -15,6 +15,8 @@ Code and results for the Original paper "Beyond elapsed time: identifying inform
 | `pub_ci.py` | Parametric-bootstrap 95% CIs for the published-study benchmarks |
 | `lit2.py` | Europe PMC search; lists records not already in the PubMed set |
 | `figures.py`, `fig1.py`, `tables_v21.py` | Figures 1–3, Table 2, Supplementary Fig. S1 and Supplementary Tables S6 and S8–S11 |
+| `verify.py`, `verify_q.py`, `pub_tails.py` | Data audit, brute-force check of the landmark-matched AUROC, quartile benchmark under eight duration distributions, tail sensitivity for published studies |
+| `review_check.py` | Checks every included study and reported AUROC against PubMed / Europe PMC |
 | `review/` | PubMed search string and the extraction table of the methodological review |
 | `results/` | Reference outputs (`simulation_runs.csv` holds every simulation run) |
 
@@ -37,6 +39,9 @@ python lit2.py
 python figures.py
 python fig1.py
 python tables_v21.py
+python verify.py ../data
+python pub_tails.py
+python review_check.py
 ```
 The datasets download automatically into `../data` (see the root README; the third dataset is Kailasam K, *IHCA data* [dataset], Zenodo 2026, doi:10.5281/zenodo.20578205, CC BY 4.0). The full simulation takes a few hours on one CPU.
 
