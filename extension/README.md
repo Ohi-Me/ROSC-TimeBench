@@ -13,6 +13,7 @@ Code and results for the Original paper "Beyond elapsed time: identifying inform
 | `pub_bench.py` | Time-only benchmark for published studies that report duration quartiles by outcome |
 | `sim3.py` | Sequence models without a duration input (route R5: gradient-boosted trees, LSTM) and one-at-a-time sensitivity analyses |
 | `real3.py` | Calibration by landmark window, per-landmark AUROC, decision impact at 10 and 20 min, CAAM EtCO2 |
+| `real4.py` | End-time grouping in the three datasets (exact 2-min groups and 10-min bands) and decision curve analysis of a futility flag at 10 and 20 min; Supplementary Tables S17-S18, Fig. S2 |
 | `pub_ci.py` | Parametric-bootstrap 95% CIs for the published-study benchmarks |
 | `lit2.py` | Europe PMC search; lists records not already in the PubMed set |
 | `figures.py`, `fig1.py`, `tables_v21.py` | Figures 1–3, Table 2, Supplementary Fig. S1 and Supplementary Tables S6 and S8–S11 |
@@ -37,6 +38,7 @@ python pub_ci.py
 python sim3.py seq 10 results/sim3_seq.csv
 python sim3.py sens 20 results/sim3_sens.csv
 python real3.py ../data
+python real4.py ../data
 python lit2.py
 python figures.py
 python fig1.py

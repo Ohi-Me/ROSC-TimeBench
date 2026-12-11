@@ -1,0 +1,10 @@
+evaluation,ED (Zenodo),CAAM,ICU
+"Elapsed time alone, event level",0.872 (0.832-0.908),0.891 (0.827-0.944),0.827 (0.778-0.872)
+"Baseline model, event level",0.678 (0.620-0.733),0.574 (0.459-0.682),0.557 (0.497-0.615)
+"Baseline + completed duration, event level",0.901 (0.862-0.933),0.873 (0.801-0.935),0.817 (0.767-0.863)
+"Elapsed time alone, 2-min end-time groups",0.500 (0.500-0.500),0.500 (0.500-0.500),0.500 (0.500-0.500)
+"Baseline model, 2-min end-time groups",0.654 (0.529-0.770),0.607 (0.406-0.792),0.505 (0.409-0.606)
+"Baseline + completed duration, 2-min end-time groups",0.723 (0.565-0.852),0.500 (0.308-0.707),0.473 (0.381-0.569)
+"Baseline model, 10-min end-time bands",0.633 (0.552-0.714),0.533 (0.382-0.690),0.518 (0.427-0.608)
+"Baseline + completed duration, 10-min end-time bands",0.783 (0.705-0.853),0.612 (0.459-0.761),0.574 (0.489-0.662)
+"Landmark model, landmark-matched",0.648 (0.592-0.696),0.583 (0.491-0.666),0.519 (0.475-0.561)
