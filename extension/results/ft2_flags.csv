@@ -1,0 +1,65 @@
+pmid,pmc,fulltext,source,n_chars,coded_risk,europepmc_row,landmark_flag,post_rosc_excluded_flag,timebase_flag,keywords
+43058494,13784050,True,europepmc,70201,high,False,False,False,True,average;duration;maximum;minimum;time-dependent
+43020455,,False,,0,moderate,False,False,False,False,
+42949906,13716206,True,europepmc,34970,high,False,True,True,False,after rosc or termination of resuscitation were excluded;after rosc or termination were excluded;average;duration;each time point;landmark;risk set;still under active cpr;time-dependent
+42947809,13710292,True,europepmc,39247,moderate,False,False,False,False,duration;prediction time
+42331690,,False,,0,high,False,False,False,False,
+42331277,,False,,0,moderate,False,False,False,False,
+41858403,12995587,True,pmc,1540,high,False,False,False,False,duration
+41794117,,False,,0,unclear,False,False,False,False,
+41455882,12853899,True,europepmc,24237,high,False,False,False,False,average;duration
+40941689,12427871,True,europepmc,33049,high,False,False,False,False,cox;duration
+40596889,12220659,True,europepmc,37818,low,False,False,False,False,duration
+40311838,,False,,0,high,False,False,False,False,
+39745399,,False,,0,high,False,False,False,False,
+38497047,10940985,True,europepmc,30514,unclear,False,False,False,False,average;before rosc;duration;maximum;mean value;minimum
+38046585,10693474,True,europepmc,30425,high,False,False,False,False,duration;maximum
+37990066,10663550,True,europepmc,36986,low,False,True,False,False,duration;each minute;every minute;time adaptive;time-adaptive;time-dependent
+37900904,10600787,True,europepmc,26152,high,False,False,False,False,average;duration;minimum
+37354894,,False,,0,low,False,False,False,False,
+37278780,10284512,True,europepmc,34099,high,False,True,False,False,average;cox;duration;maximum;minimum
+37215240,10197907,True,europepmc,40045,high,False,False,False,False,cox;duration;each minute
+37115946,,False,,0,low,False,False,False,False,
+36544293,,False,,0,high,False,False,False,False,
+36260382,8406108,True,europepmc,24371,low,False,True,False,False,average;duration;each minute;every minute;survival analysis;time-adaptive;time-to-event
+35750286,,False,,0,high,False,False,False,False,
+35706500,9096672,True,europepmc,40183,moderate,False,False,False,False,average;maximum
+34879495,,False,,0,moderate,False,False,False,False,
+34548227,,False,,0,unclear,False,False,False,False,
+34417073,,False,,0,low,False,False,False,False,
+34416306,,False,,0,high,False,False,False,False,
+32570657,,False,,0,unclear,False,False,False,False,
+32187434,,False,,0,high,False,False,False,False,
+31742569,,False,,0,low,False,False,False,False,
+31613696,,False,,0,high,False,False,False,False,
+30978377,,False,,0,high,False,False,False,False,
+29146493,,False,,0,moderate,False,False,False,False,
+28847626,,False,,0,unclear,False,False,False,False,
+27658653,,False,,0,low,False,False,False,False,
+26948821,,False,,0,low,False,False,False,False,
+43110011,,False,,0,low,False,False,False,False,
+42901369,,False,,0,low,False,False,False,False,
+34624410,,False,,0,low,False,False,False,False,
+21569166,,False,,0,low,False,False,False,False,
+40707962,12288197,True,europepmc,30996,high,True,True,False,False,average;duration;every 2 min;minimum
+41759814,,False,,0,moderate,True,False,False,False,
+40248253,12003355,True,europepmc,28472,high,True,False,False,False,duration
+37821950,10566100,True,europepmc,31211,high,True,False,True,False,average;before rosc;cox;duration
+38387215,,False,,0,moderate,True,False,False,False,
+40055156,,False,,0,moderate,True,False,False,False,
+39224381,11367279,True,europepmc,37000,high,True,False,False,False,average;duration;minimum
+35227214,8883710,True,europepmc,22651,high,True,False,False,False,average;cox;maximum;mean value;prior to rosc
+35358664,,False,,0,high,True,False,False,False,
+37583382,10424736,True,europepmc,25620,low,True,False,False,False,duration;mean value
+33045006,7549779,True,europepmc,53209,low,True,False,False,False,duration
+30446504,,False,,0,low,True,False,False,False,
+31004721,,False,,0,moderate,True,False,False,False,
+28380019,5381924,True,europepmc,25926,low,True,False,False,False,maximum
+27336894,4998332,True,europepmc,19147,low,True,False,False,False,
+24662518,,False,,0,high,True,False,False,False,
+32566238,7299661,True,europepmc,19887,moderate,True,False,False,False,average
+24139953,,False,,0,high,True,False,False,False,
+25559313,,False,,0,high,True,False,False,False,
+PMC4123184,4123184,True,europepmc,1879,low,True,False,False,False,
+25891961,,False,,0,low,True,False,False,False,
+34967366,8718237,True,europepmc,20812,high,True,False,False,False,average;duration

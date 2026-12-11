@@ -2,7 +2,9 @@
 
 How much does elapsed resuscitation time alone contribute to event-level versus cycle-level prediction of return of spontaneous circulation (ROSC)?
 
-Analysis code for the Correspondence on Huang et al., *Resuscitation* 2026;229:111387 (repository root), and for the follow-up Original paper on elapsed-time leakage in intra-arrest ROSC prediction ([extension/](extension/README.md)): a simulation of four leakage routes, a time-only benchmark computable from published duration quartiles, a landmark-matched AUROC, a third open dataset and a methodological review of 42 studies.
+Analysis code for our Correspondence on Huang et al., *Resuscitation* 2026;229:111387 (repository root), and for the follow-up Original paper on elapsed-time leakage in intra-arrest ROSC prediction ([extension/](extension/README.md)): a simulation of five leakage routes (including evaluation grouped by end time), a time-only benchmark computable from published duration quartiles, a landmark-matched AUROC, a third open dataset and a methodological survey of 64 studies.
+
+Correspondence: Kumar R, Bansal U. Elapsed time alone achieves event-level discrimination similar to a published ROSC prediction model, but not cycle-level discrimination. *Resuscitation* 2026:111425. https://doi.org/10.1016/j.resuscitation.2026.111425. Reply by Huang et al.: *Resuscitation* 2026:111427. https://doi.org/10.1016/j.resuscitation.2026.111427
 
 Rohit Kumar, Urvashi Bansal. Centre for Artificial Intelligence, Dr. B. R. Ambedkar National Institute of Technology Jalandhar, India.
 
