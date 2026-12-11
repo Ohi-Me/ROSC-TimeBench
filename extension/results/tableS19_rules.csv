@@ -1,0 +1,19 @@
+cohort,criteria,landmark,group,n_in_cpr,rosc_by_30,survival,survival_outcome
+ED (Zenodo),no bystander CPR and non-shockable rhythm,0,criteria met,287,"75/287 (26%, 21–32)","11/287 (4%, 2–7)",survival to hospital discharge
+ED (Zenodo),no bystander CPR and non-shockable rhythm,0,criteria not met,112,"49/112 (44%, 35–53)","22/112 (20%, 13–28)",survival to hospital discharge
+ED (Zenodo),no bystander CPR and non-shockable rhythm,10,criteria met,261,"54/261 (21%, 16–26)","7/261 (3%, 1–5)",survival to hospital discharge
+ED (Zenodo),no bystander CPR and non-shockable rhythm,10,criteria not met,102,"39/102 (38%, 29–48)","17/102 (17%, 11–25)",survival to hospital discharge
+ED (Zenodo),no bystander CPR and non-shockable rhythm,20,criteria met,188,"15/188 (8%, 5–13)","3/188 (2%, 1–5)",survival to hospital discharge
+ED (Zenodo),no bystander CPR and non-shockable rhythm,20,criteria not met,66,"12/66 (18%, 11–29)","8/66 (12%, 6–22)",survival to hospital discharge
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",0,criteria met,25,"7/25 (28%, 14–48)","8/25 (32%, 17–52)",admitted to hospital alive
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",0,criteria not met,87,"39/87 (45%, 35–55)","42/87 (48%, 38–59)",admitted to hospital alive
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",10,criteria met,23,"5/23 (22%, 10–42)","6/23 (26%, 13–46)",admitted to hospital alive
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",10,criteria not met,64,"18/64 (28%, 19–40)","21/64 (33%, 23–45)",admitted to hospital alive
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",20,criteria met,14,"1/14 (7%, 1–31)","2/14 (14%, 4–40)",admitted to hospital alive
+CAAM,"unwitnessed, no bystander CPR and non-shockable rhythm",20,criteria not met,38,"4/38 (11%, 4–24)","8/38 (21%, 11–36)",admitted to hospital alive
+ICU,non-shockable rhythm,0,criteria met,317,"193/317 (61%, 55–66)","47/317 (15%, 11–19)",survival to hospital discharge
+ICU,non-shockable rhythm,0,criteria not met,33,"21/33 (64%, 47–78)","13/33 (39%, 25–56)",survival to hospital discharge
+ICU,non-shockable rhythm,10,criteria met,124,"35/124 (28%, 21–37)","6/124 (5%, 2–10)",survival to hospital discharge
+ICU,non-shockable rhythm,10,criteria not met,16,"5/16 (31%, 14–56)","2/16 (12%, 3–36)",survival to hospital discharge
+ICU,non-shockable rhythm,20,criteria met,46,"5/46 (11%, 5–23)","1/46 (2%, 0–11)",survival to hospital discharge
+ICU,non-shockable rhythm,20,criteria not met,9,"0/9 (0%, 0–30)","0/9 (0%, 0–30)",survival to hospital discharge

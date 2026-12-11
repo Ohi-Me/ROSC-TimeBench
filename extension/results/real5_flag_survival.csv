@@ -1,0 +1,13 @@
+cohort,landmark,threshold,n_in_cpr,flagged,rosc_by_30_flagged,survivors_flagged,survival_outcome
+ED (Zenodo),10,0.05,363,0,0,0,survival to hospital discharge
+ED (Zenodo),10,0.1,363,0,0,0,survival to hospital discharge
+ED (Zenodo),20,0.05,254,0,0,0,survival to hospital discharge
+ED (Zenodo),20,0.1,254,144,10,2,survival to hospital discharge
+CAAM,10,0.05,87,0,0,0,admitted to hospital alive
+CAAM,10,0.1,87,1,0,0,admitted to hospital alive
+CAAM,20,0.05,52,0,0,0,admitted to hospital alive
+CAAM,20,0.1,52,11,1,2,admitted to hospital alive
+ICU,10,0.05,140,0,0,0,survival to hospital discharge
+ICU,10,0.1,140,0,0,0,survival to hospital discharge
+ICU,20,0.05,55,0,0,0,survival to hospital discharge
+ICU,20,0.1,55,32,4,1,survival to hospital discharge
