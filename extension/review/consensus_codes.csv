@@ -1,0 +1,23 @@
+pmid,R1,R2,R3,leak,reason
+43058494,no,yes,no,high,intervention delays are not completed duration (coder 2); cumulative epinephrine keeps high
+43020455,no,no,no,moderate,cycle-level predictors truncated at each cycle but primary event-level summary of a full-length sequence model (authors' reply agreed cycle-level should be primary)
+42949906,no,no,yes,moderate,full text: event-average values primary but landmark ROC at 5-20 min reported (full text outweighs abstract)
+42947809,no,no,no,low,full text: CPR duration and cumulative epinephrine excluded; blood markers measured early
+42331690,no,no,yes,moderate,abstract only on both sides: ROC cut-off at fixed 10-min PETCO2 but terminal and average PETCO2 also reported
+42331277,no,no,yes,moderate,episode means primary but last pre-outcome values separated by the authors (partly handled)
+41794117,no,no,no,low,5-s ECG segments predicting ROSC in the next 2 min; predictors local in time
+40596889,yes,no,no,moderate,full text: CASPRI (one of four compared scores) includes resuscitation duration
+39745399,no,no,no,low,full text: ROSC AUCs use means of the first 2 min after sensor attachment
+38497047,no,no,no,low,full text: ECG/impedance features of PEA segments; no R1-R3
+35706500,no,yes,no,moderate,binary prehospital drug administration is a coarse duration proxy; other P-ROSC predictors baseline
+34879495,no,no,no,low,call-to-ED time is known at ED arrival (legitimate duration at the prediction time)
+34548227,unclear,unclear,unclear,unclear,predictors not listed in the abstract
+29146493,no,no,yes,high,share of positive EtCO2 trend points over the whole series evaluated once per resuscitation
+40707962,no,yes,no,high,cardiac standstill duration accumulates with resuscitation time (proxy); evaluated per resuscitation
+41759814,no,no,yes,moderate,EEG pattern at any time during CPR (whole-episode); association study without reported discrimination
+40248253,no,no,no,low,full text: AUC only for PIIV alone; duration and adrenaline only in association model
+38387215,no,yes,unclear,moderate,cumulative pre-ROSC adrenaline in the multivariable model; AUC reported for lactate (abstract only)
+40055156,no,no,no,low,lactate clearance at fixed 10- and 20-min landmarks
+31004721,no,no,yes,moderate,maximum rSO2 rise over fixed windows; windows may include the rise at ROSC
+32566238,no,no,yes,high,full text: mean rSO2 and change to hospital arrival summarise the prehospital episode; event-level
+34967366,no,yes,yes,high,CCF averaged over CPR (whole-episode) and number of interruptions (proxy)
