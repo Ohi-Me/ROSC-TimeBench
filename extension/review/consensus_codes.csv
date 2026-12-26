@@ -19,5 +19,5 @@ pmid,R1,R2,R3,leak,reason
 38387215,no,yes,no,unclear,cumulative pre-ROSC adrenaline in the multivariable model; AUC reported for lactate (abstract only); author review (RK and UB): R3 no and leak risk unclear
 40055156,no,no,no,low,lactate clearance at fixed 10- and 20-min landmarks
 31004721,no,yes,yes,high,maximum rSO2 rise over fixed windows; windows may include the rise at ROSC; author review (RK and UB): R2 yes and leak risk high
-32566238,no,no,no,unclear,full text: mean rSO2 and change to hospital arrival summarise the prehospital episode; event-level; author review (RK and UB): R3 no and leak risk unclear
+32566238,no,no,yes,high,full text: mean rSO2 and change to hospital arrival summarise the prehospital episode; event-level; author review (RK and UB): R3 yes (whole-episode mean rSO2) and leak risk high
 34967366,no,yes,yes,unclear,CCF averaged over CPR (whole-episode) and number of interruptions (proxy); author review (RK and UB): leak risk unclear

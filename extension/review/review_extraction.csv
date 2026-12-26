@@ -26,21 +26,21 @@ pmid,year,journal,setting,outcome,predictor_or_model,prediction_time,duration_fe
 35706500,2022,EClinicalMedicine,OHCA EMS (PAROS),prehospital ROSC,P-ROSC score (AutoScore),end of prehospital phase,no,yes (prehospital drug administration),no,event,0.806,no,moderate,yes,check whether drug administration depends on duration | consensus 11 Dec 2026 (two independent coders): binary prehospital drug administration is a coarse duration proxy; other P-ROSC predictors baseline
 34879495,2021,Am J Emerg Med,OHCA shocked,death on or before ED arrival,TOR rule (EMS call-to-ED time + EtCO2),ED arrival,no (consensus),no,no,event,not in abstract,no,low,yes, | consensus 11 Dec 2026 (two independent coders): call-to-ED time is known at ED arrival (legitimate duration at the prediction time)
 34548227,2021,J Emerg Med,OHCA ED,survived event (sustained ROSC),RF / MLP / LR,unclear,unclear,unclear,unclear (consensus),event,0.712,no,unclear,yes,check 11 predictors | consensus 11 Dec 2026 (two independent coders): predictors not listed in the abstract
-34417073,2022,Ann Emerg Med,OHCA EMS,time to on-scene ROSC,Cox / RSF / DeepHit,baseline (time-to-event),no,no,no,time-to-event,C-index 0.873,,low,yes,survival framework avoids the problem
+34417073,2022,Ann Emerg Med,OHCA EMS,time to on-scene ROSC,Cox / RSF / DeepHit,baseline (time-to-event),no,no,no,time-to-event,C-index 0.873,no,low,yes,survival framework avoids the problem
 34416306,2021,Resuscitation,OHCA PEA,ROSC,delta EtCO2 first-to-final; final EtCO2,whole episode,no,no,yes (final value and delta),event,not in abstract,no,high,yes,
 32570657,2020,Stud Health Technol Inform,OHCA,ROSC,machine learning vs RACA,unclear,unclear,unclear,unclear,event,not in abstract,no,unclear,yes,
 32187434,2020,Int J Clin Pract,OHCA ED,sustained ROSC,WATCH-CPR score,end of resuscitation,yes (chest compression duration <30 min),no,no,event,0.775,no,high,yes,
-31742569,2019,Eur J Anaesthesiol,OHCA non-shockable,sustained ROSC,initial EtCO2,fixed early time,no,no,no,event,not in abstract,,low,yes,
+31742569,2019,Eur J Anaesthesiol,OHCA non-shockable,sustained ROSC,initial EtCO2,fixed early time,no,no,no,event,not in abstract,no,low,yes,
 31613696,2020,Prehosp Emerg Care,OHCA EMS (France),ROSC,maximum EtCO2 during CPR,whole episode,no,no,yes (maximum EtCO2),event,0.77-0.89,no,high,yes,
 30978377,2019,Resuscitation,ED CA,ROSC,EtCO2 and cerebral oximetry (final minute; last-5-min trend; first-to-last delta),end of resuscitation,no,no,yes (final minute; delta),event,final minute 0.89 (CerOx),no,high,yes,
 29146493,2018,Resuscitation,OHCA EMS,ROSC,% of CO2 time points with positive trend,whole episode,no,no,yes (share over whole series),event,0.635,no,high,yes, | consensus 11 Dec 2026 (two independent coders): share of positive EtCO2 trend points over the whole series evaluated once per resuscitation
 28847626,2018,Am J Emerg Med,OHCA ED,sustained ROSC,rSO2 and EtCO2,unclear,no,no,unclear,event,0.69 / 0.77,no,unclear,yes,check measurement definition
-27658653,2017,Resuscitation,OHCA ED,ROSC (dynamic),parametric survival model,time-updated,landmark time,no,no,time-to-event,,,low,yes,good practice: survival framework
-26948821,2016,Resuscitation,OHCA ED,ROSC,3-min EtCO2,fixed early time,no,no,no,event,0.80,,low,yes,
-43110011,2026,Curr Probl Cardiol,OHCA ED,ROSC,EtCO2 at 2 min vs arrival blood gas,fixed early time,no,no,no,event,0.83,,low,yes,
-42901369,2026,Resuscitation,ED CA,ROSC,capnography during first six cycles,fixed early window,no,no,no,event,n/a (association),,low,yes,
-34624410,2021,Resuscitation,OHCA and IHCA,ROSC,pulse oximetry waveform first 2 min,fixed early time,no,no,no,event,not in abstract,,low,yes,
-21569166,2011,Acad Emerg Med,hospital CA,ROSC,capnography features 5-10 min after intubation,fixed window,no,no,no,event,,,low,yes,
+27658653,2017,Resuscitation,OHCA ED,ROSC (dynamic),parametric survival model,time-updated,landmark time,no,no,time-to-event,,no,low,yes,good practice: survival framework
+26948821,2016,Resuscitation,OHCA ED,ROSC,3-min EtCO2,fixed early time,no,no,no,event,0.80,no,low,yes,
+43110011,2026,Curr Probl Cardiol,OHCA ED,ROSC,EtCO2 at 2 min vs arrival blood gas,fixed early time,no,no,no,event,0.83,no,low,yes,
+42901369,2026,Resuscitation,ED CA,ROSC,capnography during first six cycles,fixed early window,no,no,no,event,n/a (association),no,low,yes,
+34624410,2021,Resuscitation,OHCA and IHCA,ROSC,pulse oximetry waveform first 2 min,fixed early time,no,no,no,event,not in abstract,no,low,yes,
+21569166,2011,Acad Emerg Med,hospital CA,ROSC,capnography features 5-10 min after intubation,fixed window,no,no,no,event,,no,low,yes,
 42145111,2026,Circulation,OHCA (PART trial),ROSC,EtCO2 trajectories,time-updated (earliest minute),no,no,trajectory,landmark-like,n/a (risk ratios),,low,no,association study; no discrimination reported
 38452995,2024,Resuscitation,OHCA (Japan),favourable neurological outcome,AI-TOR rule,end of prehospital phase,no,no,no,event,0.95-0.97,,,no,outcome not ROSC
 38188554,2024,World J Emerg Med,CA,unsustained ROSC,post-ROSC delta EtCO2 and POP,after ROSC,no,no,no,episode,0.75-0.90,,,no,outcome after ROSC
@@ -65,7 +65,7 @@ pmid,year,journal,setting,outcome,predictor_or_model,prediction_time,duration_fe
 28380019,2017,PLoS One,OHCA ED,ROSC,ROTEM and lactate during CPR,ED arrival,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
 27336894,2016,Medicine (Baltimore),OHCA ED,ROSC,arterial blood gas on ED arrival,ED arrival,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; abstract-level
 24662518,2015,Emerg Med J,ED,ROSC,mean rSO2 during CPR,end of resuscitation,no,no,yes (mean over CPR),event,not in abstract,no,high,yes,Europe PMC addition; abstract-level
-32566238,2020,Acute Med Surg,OHCA prehospital,prehospital ROSC,rSO2 at ambulance and hospital arrival,fixed times,no,no,no (consensus),event,not in abstract,no,unclear,yes,Europe PMC addition; abstract-level | consensus 11 Dec 2026 (two independent coders): full text: mean rSO2 and change to hospital arrival summarise the prehospital episode; event-level; author review (RK and UB): R3 no and leak risk unclear
+32566238,2020,Acute Med Surg,OHCA prehospital,prehospital ROSC,rSO2 at ambulance and hospital arrival,fixed times,no,no,yes (consensus),event,not in abstract,no,high,yes,Europe PMC addition; abstract-level | consensus 11 Dec 2026 (two independent coders): full text: mean rSO2 and change to hospital arrival summarise the prehospital episode; event-level; author review (RK and UB): R3 yes (whole-episode mean rSO2) and leak risk high
 24139953,2014,Am J Emerg Med,OHCA ED,ROSC,rise in cerebral saturation from start to end of CPR,end of resuscitation,no,no,yes (start-to-end change),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
 25559313,2015,Am J Emerg Med,OHCA ED,ROSC,initial and final abdominal and cerebral saturation,end of resuscitation,no,no,yes (start-to-end change),event,n/a (association),no,high,yes,Europe PMC addition; abstract-level
 PMC4123184,2014,Scand J Trauma Resusc Emerg Med,OHCA prehospital,non-ROSC,initial EtCO2 < 1.33 kPa,first measurement,no,no,no,event,not in abstract,no,low,yes,Europe PMC addition; no abstract in Europe PMC record; check full text
